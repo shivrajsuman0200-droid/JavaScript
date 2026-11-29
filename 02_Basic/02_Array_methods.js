@@ -29,7 +29,7 @@ const real_another_array = another_array.flat(Infinity)
 // console.log(Array.from("shivraj suman"));
 
 // Array.of() => creates an array from variable number of arguments , regardless of number or type of the arguments.
-console.log(Array.of("hello","hii","whats up"));
+// console.log(Array.of("hello","hii","whats up"));
 
  
 
