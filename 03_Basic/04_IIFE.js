@@ -5,7 +5,7 @@
 (function executing(){
     // Named IIFI
     console.log('executed');
-})(); // this will get executed immediately after creation
+})(); // This will get executed immediately after creation
 // here semicolon is necessary else the JS will not know when to stop the execution 
 
 
