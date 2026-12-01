@@ -31,5 +31,7 @@ JsUser.greetingTwo = function(){
     console.log(`Hello JS user, ${this.name}`);
 }
 
+// console.log(JsUser)
+
 console.log(JsUser.greeting());
-console.log(JsUser.greetingTwo());
+// console.log(JsUser.greetingTwo());
