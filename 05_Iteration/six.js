@@ -12,3 +12,5 @@ const newNums = mynums
 console.log(newNums);
 
 
+
+
