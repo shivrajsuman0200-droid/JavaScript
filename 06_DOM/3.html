@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM III</title>
+    <style>
+        body{
+            background-color: #212121; 
+            color:white;  
+        }
+    </style>
+</head>
+<body>
+        
+</body>
+<script>
+    const heading = document.createElement("H1")
+    console.log(heading);
+    heading.className = "Red"
+    heading.id = Math.round(Math.random()*10+1)
+    heading.setAttribute("Title","Main")
+    heading.style.backgroundColor = "green"
+    
+    // heading.innerText = "Hello this is the text"
+    const addText = document.createTextNode("Hello this is the text")
+    heading.appendChild(addText)
+    document.body.appendChild(heading)
+    
+
+</script>
+</html>
