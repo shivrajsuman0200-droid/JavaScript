@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Last Lec on DOM</title>
+    <style>
+      body {
+        background-color: #212121;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <ul class="language">
+      <li>JavaScript</li>
+      
+    </ul>
+  </body>
+  <script>
+    function addLang(langName) {
+      const elem = document.createElement('li')
+      elem.innerHTML = `${langName}` // traversing happens 
+      document.querySelector('.language').appendChild(elem)
+    }  
+    addLang("Rust")
+    addLang("Python")
+    addLang("CPP")
+    addLang("Java")
+    
+    // trying to avoid traversing
+    function addOptiLang(langName){
+        const li = document.createElement("li")
+        li.appendChild(document.createTextNode(langName))
+        document.querySelector('.language').appendChild(li)
+        
+    }
+
+    addOptiLang("C")
+    addOptiLang("Golang")
+
+
+
+    // Editing the elements 
+const secLang = document.querySelector("li:nth-child(2)")
+// secLang.innerHTML = "Mojo"
+const newLi = document.createElement("li")
+newLi.textContent = "Mojo"
+secLang.replaceWith(newLi) 
+
+// Another example of Edit
+
+// const firstLang = document.querySelector("li:nth-child(1)")
+// const firstLang = document.querySelector("li:first-child")
+const firstLang = document.querySelectorAll("li")[0]
+// console.log(firstLang);
+firstLang.innerHTML="Rust"
+
+// Remove :
+const lastLang = document.querySelector("li:last-child")
+// console.log(lastLang);
+lastLang.remove()
+
+
+
+  </script>
+</html>
