@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dom learning</title>
+    <style>
+        .bg-colour{
+            background-color: rgba(0, 0, 0, 0.901);
+            color: rgba(255, 255, 255, 0.733);
+        }
+    </style>
+</head>
+<body class="bg-colour">
+    <div >
+        <h1 id="title" class="heading">DOM learning <span style="display: none;">Test text</span></h1>
+        <!-- difference between innerText and textContent:
+         innerText : Only shows the visible text
+         textContent : Shows all the text present inside 
+         innerHTML : return the whole html content inside it. 
+         -->
+
+        <p>Lorem ipsum dolor sit amet.</p> 
+        <ul>
+            <li class="list-item">one</li>
+            <li class="list-item">two</li>
+            <li class="list-item">three</li>
+            <li class="list-item">four</li>
+        </ul>
+
+        <!-- If you try to access the list items using className you will get an HTMLCollection 
+         To convert that HTMLCollection to an javaScript Object , you need to use const arr1 = Array.from(document.getElementByClassName("li"))
+          this will convert and store the listItems as an array in arr1 variable. 
+        -->
+    
+    </div>
+</body> 
+</html>
