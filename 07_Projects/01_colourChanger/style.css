@@ -1,0 +1,44 @@
+body {
+  background-color: #212121;
+  color: white;
+}
+
+#Expl{
+    font-size: larger;
+    font-weight: bolder;
+}
+
+#gray{
+    height: 200px;
+    width: 250px;
+    background-color: gray;
+    margin: 30px;
+    border: 2px solid pink;
+}
+#green{
+    height: 200px;
+    width: 250px;
+    background-color: green;
+    margin: 30px;
+    border: 2px solid pink;
+}
+#blue{
+    height: 200px;
+    width: 250px;
+    background-color: blue;
+    margin: 30px;
+    border: 2px solid pink;
+}
+#yellow{
+    height: 200px;
+    width: 250px;
+    background-color: yellow;
+    margin: 30px;
+    border: 2px solid pink;
+}
+
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
