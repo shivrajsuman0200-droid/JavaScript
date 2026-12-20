@@ -1,0 +1,166 @@
+```css
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    color: #f1f5f9;
+    font-family: 'Segoe UI', sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+body > h1,
+body > p {
+    display: none;
+}
+
+.form {
+    width: 90%;
+    max-width: 450px;
+    background: #1e293b;
+    padding: 40px 30px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+
+    position: relative;
+    margin-top: -100px;
+}
+
+/* Heading */
+.form::before {
+    content: "NUMBER GUESSING GAME";
+    display: block;
+    font-size: 24px;
+    font-weight: 700;
+    color: #38bdf8;
+    margin-bottom: 30px;
+}
+
+/* Label */
+label {
+    display: block;
+    font-size: 17px;
+    margin-bottom: 15px;
+    color: #cbd5e1;
+}
+
+/* Input */
+.guessField {
+    width: 100%;
+    padding: 14px;
+    border: 2px solid #475569;
+    border-radius: 8px;
+    background: #0f172a;
+    color: white;
+    font-size: 22px;
+    text-align: center;
+    outline: none;
+    transition: 0.3s;
+}
+
+.guessField:focus {
+    border-color: #38bdf8;
+    box-shadow: 0 0 10px rgba(56, 189, 248, 0.2);
+}
+
+/* Submit button */
+.guessSubmit {
+    width: 100%;
+    margin-top: 20px;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background: #0284c7;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.guessSubmit:hover {
+    background: #0ea5e9;
+    transform: translateY(-2px);
+}
+
+.guessSubmit:disabled {
+    background: #475569;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Results section */
+.resultParas {
+    width: 90%;
+    max-width: 450px;
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 20px;
+    position: absolute;
+    top: calc(50% + 220px);
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.resultParas p {
+    margin: 12px 0;
+    font-size: 15px;
+    color: #cbd5e1;
+}
+
+.guesses {
+    color: #38bdf8;
+    font-weight: bold;
+}
+
+.lastResult {
+    color: #4ade80;
+    font-weight: bold;
+}
+
+/* Low / high message */
+.lowOrHigh {
+    margin-top: 20px;
+    font-size: 17px;
+    color: #fbbf24;
+}
+
+/* New game button */
+.button {
+    margin-top: 20px;
+    padding: 12px;
+    background: #16a34a;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #22c55e;
+}
+
+.button h2 {
+    font-size: 16px;
+    color: white;
+}
+
+/* Mobile */
+@media (max-width: 500px) {
+    .form {
+        padding: 30px 20px;
+    }
+
+    .resultParas {
+        width: 90%;
+    }
+}
+```
