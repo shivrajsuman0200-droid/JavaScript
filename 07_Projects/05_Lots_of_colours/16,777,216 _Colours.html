@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        background-color: #000;
+    }
+</style>
+<body>
+    
+    
+</body>
+
+<script>
+const body = document.querySelector('body');
+
+let backgroundColor = 0;
+
+setInterval(function() {
+    backgroundColor++;
+
+    body.style.backgroundColor =
+        `#${backgroundColor.toString(16).padStart(6, '0')}`; // here to string converts the number into hexadecimal string and padStart ensures the string have 16 characters filling the rest of the places with '0'
+
+    if (backgroundColor > 0xffffff) { // just to reset the colours back to black.
+        backgroundColor = 0;
+    } 
+
+}, 250);
+</script>
+</html>
