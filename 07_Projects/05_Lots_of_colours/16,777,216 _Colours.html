@@ -25,11 +25,12 @@ setInterval(function() {
 
     body.style.backgroundColor =
         `#${backgroundColor.toString(16).padStart(6, '0')}`; // here to string converts the number into hexadecimal string and padStart ensures the string have 16 characters filling the rest of the places with '0'
-
+    console.log(backgroundColor.toString(16).padStart(6, '0'));
+    
     if (backgroundColor > 0xffffff) { // just to reset the colours back to black.
         backgroundColor = 0;
     } 
 
-}, 250);
+},0);
 </script>
 </html>
