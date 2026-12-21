@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Async JavaScript</h1>
+    <button id="stop">Stop</button>
+</body>
+<script>
+    const sayMyName = function(){
+        console.log("shivraj");
+    }
+    setTimeout(sayMyName,2000) // dont call the function just give the reference... avoid putting () after the function name
+
+    let x = 1;
+    const number = setInterval(function(){
+        if(x<5){
+            console.log(`Number: ${x}`);
+            x++;
+        }       
+    },2000)
+
+    document.querySelector('#stop').addEventListener('click',function(){
+        clearInterval(number); // this will clear interval whose reference is given; in this case number
+        console.log('Stopped');
+    })
+
+</script>
+</html>
